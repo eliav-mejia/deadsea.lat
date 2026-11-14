@@ -1,0 +1,7 @@
+node_modules/
+dist/
+.env
+.env.local
+.wrangler/
+_interno/
+medios-fuente/

@@ -1,0 +1,21 @@
+{
+  "name": "deadsea.lat",
+  "private": true,
+  "version": "1.1.0",
+  "description": "DEADSEA · Turismo e Innovación · sitio de conceptos (Lameyer Variante B, TypeScript + Worker)",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "tsc --noEmit && esbuild src/main.ts --bundle --format=iife --target=es2020 --outfile=js/deadsea.js",
+    "test": "vitest run && node tools/verificar-rutas.mjs",
+    "verificar": "node tools/verificar-rutas.mjs"
+  },
+  "devDependencies": {
+    "typescript": "5.9.3",
+    "vitest": "4.1.11",
+    "@cloudflare/workers-types": "4.20260702.1",
+    "wrangler": "4.149.0",
+    "esbuild": "0.28.2",
+    "vite": "7.3.7"
+  }
+}

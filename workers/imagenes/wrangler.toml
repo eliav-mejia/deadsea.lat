@@ -1,0 +1,9 @@
+name = "deadsea-imagenes"
+main = "src/index.ts"
+compatibility_date = "2026-09-01"
+
+# Rutas del sitio que pasan por el Worker (ajustar al dominio real):
+# routes = [{ pattern = "deadsea.lat/images/*", zone_name = "deadsea.lat" }]
+
+[vars]
+DOMINIOS_PERMITIDOS = "deadsea.lat,www.deadsea.lat"

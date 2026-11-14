@@ -1,0 +1,23 @@
+/* Capa 1 · tokens · DEADSEA (azul marino del logo #25265d + laguna caribeña) */
+:root {
+  --marino: #25265d;        /* color exacto del logo */
+  --abismo: #12133a;
+  --laguna: #2ec4c6;
+  --espuma: #7ff0e2;
+  --cielo: #8fb8ff;
+  --sal: #f3f8fa;
+  --blanco: #ffffff;
+
+  --tinta: #1b1c45;
+  --suave: #5a6385;
+  --fondo: var(--sal);
+  --superficie: var(--blanco);
+  --acento: var(--laguna);
+  --linea: rgba(37, 38, 93, .12);
+
+  --degradado: linear-gradient(135deg, var(--laguna) 0%, #3b82f6 55%, var(--marino) 100%);
+  --sombra: 0 24px 60px -24px rgba(18, 19, 58, .35);
+  --radio: 22px;
+  --display: 'Unbounded', 'Plus Jakarta Sans', system-ui, sans-serif;
+  --ancho: 1180px;
+}
